@@ -1,0 +1,12 @@
+services:
+  web:
+    image: suyashjain7/suyash-devops-lab2:1.0
+    container_name: lab2-web
+    ports:
+      - "8082:80"
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:alpine
+    container_name: lab2-redis
